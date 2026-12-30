@@ -1,0 +1,12 @@
+# Herdr auto-generated files inside mod directories
+**/gpui-kit.d.ts
+**/gpui-base.d.ts
+**/herdr.d.ts
+**/jsconfig.json
+*.d.ts
+
+# Dependencies & OS noise
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
